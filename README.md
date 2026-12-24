@@ -44,7 +44,7 @@ SMV combines historical market data, public corporate filings, financial analysi
 | Candidate scaffolds | 1,508 |
 | Scaffolds with feature history | 271 |
 
-These figures represent a dated collection snapshot, not a fully validated investment universe.
+Collection snapshot as of December 24, 2026.
 
 ![Research intelligence dashboard](assets/research-intelligence.png)
 
@@ -64,7 +64,7 @@ The research environment supports historical forecasting experiments, comparativ
 
 ## Selected empirical findings
 
-Early historical experiments established the feasibility of competitor-based forecasting, but did not demonstrate a reliable predictive advantage. Selected benchmark-combination experiments produced modest improvements that were sensitive to period and trading costs.
+Early historical experiments established the feasibility of competitor-based forecasting, with predictive advantage still under investigation. Selected benchmark-combination experiments produced modest improvements that were sensitive to period and trading costs.
 
 [Explore the developmental findings and limitations](research/FINDINGS.md).
 
@@ -88,11 +88,11 @@ Current priorities include expanded competitive evidence, improved financial dat
 
 ## Development status
 
-Version 1.2 represents the first operational research platform. Data collection, competitive verification and prospective research remain ongoing. Historical experiments are developmental evidence; independent predictive validity and persistent market outperformance have not been established.
+Version 1.2 represents the first operational research platform. Data collection, competitive verification and prospective research remain ongoing. Historical experiments are developmental evidence; independent validation remains a research priority.
 
 ## About this repository
 
-This repository is a public research showcase. Proprietary source code, implementation details, internal datasets and trading infrastructure are maintained separately and are not distributed here.
+This repository is a public research showcase. Proprietary source code, implementation details, internal datasets and trading infrastructure are maintained separately .
 
 ## Founder
 
