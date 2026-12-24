@@ -6,8 +6,6 @@
 
 Independent Quantitative Financial Research
 
-**Equity Valuation · Competitive Intelligence · Empirical Market Research**
-
 Version 1.2 &nbsp; | &nbsp; Established December 2026
 
 [Research Overview](#overview) · [Research Infrastructure](#research-infrastructure) · [Competitive Intelligence](#competitive-intelligence) · [Founder](#founder)
