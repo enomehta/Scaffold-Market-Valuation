@@ -9,10 +9,8 @@
 
 ## Publication checkpoint
 
-January 14, 2027 is the planned initial research publication checkpoint. The scope will reflect the evidence available at that date; it is not a deadline for establishing predictive validity.
+January 14, 2027 is the planned initial research publication checkpoint. The scope will reflect the evidence available at that date.
 
 ## Longer-term research
 
 Continue independent validation, examine robustness across market conditions, and investigate subsequent model versions only after documenting lessons from the current framework.
-
-Milestones are research objectives, not promises of investment performance or fixed completion dates.
