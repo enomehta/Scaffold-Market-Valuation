@@ -2,7 +2,8 @@
 
 | Date | Milestone |
 | --- | --- |
-| December 9, 2026 | Initial SMV research initiative established. |
+| November 7, 2026 | Intellectual development begins with the original think piece. |
+| December 9, 2026 | Formal quantitative research and software development begin. |
 | December 2026 | Pilot historical financial collection and competitor comparisons. |
 | December 2026 | Expanded research universe, accounting checks and historical forecasting experiments. |
 | December 2026 | Benchmark comparisons, portfolio experiments and independent-validation protocol development. |
