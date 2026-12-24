@@ -24,6 +24,12 @@ Scaffold Market Valuation is an independent research and software initiative inv
 
 The project examines companies in the context of their competitive markets, financial condition and valuation history rather than treating share-price movements in isolation. Its objective is to develop an empirically testable framework for equity research.
 
+## Research hypothesis
+
+Can historical financial similarities between direct competitors provide incremental information about future equity returns beyond conventional benchmarks?
+
+[Read the research hypothesis and empirical questions](research/HYPOTHESIS.md).
+
 ## Research infrastructure
 
 SMV combines historical market data, public corporate filings, financial analysis, competitive relationship verification and comparative model evaluation in a continuously developing research environment.
@@ -55,6 +61,30 @@ A central research principle is that economically meaningful competitive relatio
 ## Experimental framework
 
 The research environment supports historical forecasting experiments, comparative model evaluation, benchmark comparisons, prospective observation and systematic reporting. Its design emphasizes chronological data availability, evidence quality, reproducibility and the distinction between exploratory findings and independent validation.
+
+## Selected empirical findings
+
+Early historical experiments established the feasibility of competitor-based forecasting, but did not demonstrate a reliable predictive advantage. Selected benchmark-combination experiments produced modest improvements that were sensitive to period and trading costs.
+
+[Explore the developmental findings and limitations](research/FINDINGS.md).
+
+## Development history
+
+From the initial research initiative on December 9, 2026, to the operational V1.2 research platform on December 24, 2026.
+
+[View the development timeline](research/DEVELOPMENT.md).
+
+## Publications
+
+The initial research publication checkpoint is planned for **January 14, 2027**.
+
+[Visit the publication archive](publications/README.md).
+
+## Research roadmap
+
+Current priorities include expanded competitive evidence, improved financial data quality and genuinely prospective validation.
+
+[View the research roadmap](research/ROADMAP.md).
 
 ## Development status
 
