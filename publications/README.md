@@ -4,7 +4,7 @@ This directory is reserved for approved public SMV research papers and reports.
 
 | Publication | Status |
 | --- | --- |
-| Scaffold Market Valuation: An Empirical Investigation of Historical Competitive Financial Similarity and Equity Return Prediction | Planned initial publication checkpoint: January 14, 2027 |
+| Scaffold Market Valuation: Financial Similarity and Market Returns | Planned initial publication checkpoint: January 14, 2027 |
 
 The initial paper will present historical experiments, prospective observations and the validation framework.
 
