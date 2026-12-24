@@ -1,7 +1,20 @@
-# Scaffold Market Valuation (SMV)
+<div align="center">
 
-**Independent quantitative financial research**  
-Founded by Eno Mehta · December 2026 · Version 1.2
+# SMV
+
+### Scaffold Market Valuation
+
+Independent Quantitative Financial Research
+
+**Equity Valuation · Competitive Intelligence · Empirical Market Research**
+
+Version 1.2 &nbsp; | &nbsp; Established December 2026
+
+[Research Overview](#overview) · [Research Infrastructure](#research-infrastructure) · [Competitive Intelligence](#competitive-intelligence) · [Founder](#founder)
+
+</div>
+
+---
 
 ![SMV research terminal overview](assets/terminal-overview.png)
 
