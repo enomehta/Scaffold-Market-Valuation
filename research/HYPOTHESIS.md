@@ -12,4 +12,3 @@ The motivating question is whether a company's financial condition can be interp
 
 The null hypothesis is that the framework offers no reliable incremental predictive advantage over appropriate benchmarks. Negative findings are informative and will be retained.
 
-This public overview describes the research questions, not the proprietary scoring or trading implementation.
