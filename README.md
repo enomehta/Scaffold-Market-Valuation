@@ -6,7 +6,7 @@
 
 Independent Quantitative Financial Research
 
-Version 1.2 &nbsp; | &nbsp; Established December 2026
+Version 1.2 &nbsp; | &nbsp; Established November 7, 2026
 
 [Research Overview](#overview) · [Research Infrastructure](#research-infrastructure) · [Competitive Intelligence](#competitive-intelligence) · [Founder](#founder)
 
@@ -70,7 +70,7 @@ Early historical experiments established the feasibility of competitor-based for
 
 ## Development history
 
-From the initial research initiative on December 9, 2026, to the operational V1.2 research platform on December 24, 2026.
+From the original think piece on November 7, 2026, through formal quantitative research beginning December 9, to the operational V1.2 platform on December 24, 2026.
 
 [View the development timeline](research/DEVELOPMENT.md).
 
