@@ -1,0 +1,14 @@
+# Development history
+
+| Date | Milestone |
+| --- | --- |
+| December 9, 2026 | Initial SMV research initiative established. |
+| December 2026 | Pilot historical financial collection and competitor comparisons. |
+| December 2026 | Expanded research universe, accounting checks and historical forecasting experiments. |
+| December 2026 | Benchmark comparisons, portfolio experiments and independent-validation protocol development. |
+| December 23–24, 2026 | Operational market-research integration and continuous collection infrastructure. |
+| December 24, 2026 | Version 1.2 research terminal, comparative research environment and reporting infrastructure. |
+
+## Research philosophy
+
+Development is iterative, with emphasis on documented decisions, reproducible experiments, transparent limitations and preservation of negative findings. Engineering milestones are distinguished from scientific validation.
