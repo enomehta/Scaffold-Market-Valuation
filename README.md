@@ -6,6 +6,8 @@
 
 Independent Quantitative Financial Research
 
+Built with Codex · GPT-6.3 Astra
+
 Version 1.2 &nbsp; | &nbsp; Established November 7, 2026
 
 [Research Overview](#overview) · [Research Infrastructure](#research-infrastructure) · [Competitive Intelligence](#competitive-intelligence) · [Founder](#founder)
