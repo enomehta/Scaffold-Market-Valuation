@@ -6,6 +6,7 @@
 - Improve data completeness, accounting comparability and provenance.
 - Continue prospective observation and comparative benchmark evaluation.
 - Preserve frozen historical experiments and maintain an auditable research record.
+- Continue reviewing the 36 provisional pairs reported at the December 25 checkpoint; keep them distinct from qualified historical evidence until verification is complete.
 
 ## Publication checkpoint
 
