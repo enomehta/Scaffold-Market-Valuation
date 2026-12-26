@@ -9,6 +9,7 @@
 | December 2026 | Benchmark comparisons, portfolio experiments and independent-validation protocol development. |
 | December 23–24, 2026 | Operational market-research integration and continuous collection infrastructure. |
 | December 24, 2026 | Version 1.2 research terminal, comparative research environment and reporting infrastructure. |
+| December 25, 2026 | Expanded evidence collection to 2,352 SEC-researched companies and 399 sufficient feature histories, within a discovered universe of 5,981 companies. Historical verification and provisional-pair review continued. |
 
 ## Research philosophy
 
