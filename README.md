@@ -36,17 +36,18 @@ Can historical financial similarities between direct competitors provide increme
 
 SMV combines historical market data, public corporate filings, financial analysis, competitive relationship verification and comparative model evaluation in a continuously developing research environment.
 
-| Research coverage | December 24, 2026 |
+| Research coverage | December 25, 2026 |
 | :--- | ---: |
 | Companies discovered | 5,981 |
-| SEC-researched companies | 1,343 |
-| Companies with historical prices | 1,564 |
-| Companies with financial statements | 1,485 |
-| Historical competitor pairs | 14 |
-| Candidate scaffolds | 1,508 |
-| Scaffolds with feature history | 271 |
+| SEC-researched companies | 2,352 |
+| Companies with historical prices | 2,654 |
+| Companies with financial statements | 2,494 |
+| Frozen historical competitor pairs | 13 |
+| Exploratory competitor pairs | 1 |
+| Candidate snapshots | 2,180 |
+| Sufficient feature histories | 399 |
 
-Collection snapshot as of December 24, 2026.
+Collection snapshot as of December 25, 2026. An additional 36 provisional pairs remain under review, with zero newly qualified pairs from that review. Independent validation remains ongoing.
 
 ![Research intelligence dashboard](assets/research-intelligence.png)
 
