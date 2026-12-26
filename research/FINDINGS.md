@@ -14,6 +14,10 @@ Developmental portfolio experiments examined whether a small SMV allocation coul
 
 The evaluated periods form part of the historical development dataset.
 
+## December 25 research checkpoint
+
+The research universe contains 5,981 discovered companies, of which 2,352 have undergone SEC research. There are 399 sufficient feature histories, 13 frozen historical pairs and one exploratory pair. A separate review identified 36 provisional pairs; zero newly qualified pairs emerged from that review. These figures reflect research coverage and verification progress. Independent predictive advantage has yet to be established.
+
 ## Research implications
 
 - Expand verified historical competitive relationships and usable financial observations.
